@@ -1,0 +1,26 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+public class enemyHealthBar : MonoBehaviour
+{
+    // Start is called before the first frame update
+    public Slider healthBar;
+    public Gradient healthIndicator;
+    public Image fill;
+
+    public void setMaxHealth(float Health)
+    {
+        healthBar.maxValue = Health;
+        healthBar.value = Health;
+        fill.color = healthIndicator.Evaluate(1);
+    }
+
+    public void SetHealthBar(float health)
+    {
+        healthBar.value = health;
+        fill.color = healthIndicator.Evaluate(healthBar.normalizedValue);
+
+     
+    }
+}
