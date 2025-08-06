@@ -1,0 +1,5 @@
+
+Reference List
+WALL JUMPING & CAMERA EFFECTS - Unity Tutorial. 2022. YouTube video, added by Dave / GameDevelopment. [Online]. Available at: https://www.youtube.com/watch?v=WfW0k5qENxM&ab_channel=Dave%2FGameDevelopment [Accessed 2 April 2024]
+
+ADVANCED WALL RUNNING - Unity Tutorial (Remastered). 2022. YouTube video, added by Dave / GameDevelopment. [Online]. Available at: https://www.youtube.com/watch?v=gNt9wBOrQO4&ab_channel=Dave%2FGameDevelopment [Accessed 27 March 2024]
